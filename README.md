@@ -1,0 +1,2 @@
+# code-mania
+studying code
